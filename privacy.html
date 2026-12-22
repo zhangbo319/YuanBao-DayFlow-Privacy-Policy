@@ -36,6 +36,7 @@
     <ul>
       <li><strong>日历权限（可选，严格只读）：</strong>仅当您主动开启「显示系统日历日程」时，应用才通过 Apple <code>EventKit</code> 在本地内存只读查询当天事件以便在时间轴叠加展示与冲突避让。应用绝不修改、删除或上传您的系统日历数据。</li>
       <li><strong>闹钟与实时活动（iOS）：</strong>仅用于通过 Apple <code>AlarmKit</code> 与 <code>ActivityKit</code> 在设备本地为您标记的重要日程触发响铃与锁屏倒计时。</li>
+      <li><strong>麦克风与语音识别（可选）</strong> 仅在您启动语音排期时，应用才使用麦克风和 Apple 原生语音识别将口述内容转为日程文字。系统优先在本机转写，本机识别不可用时可能将音频发送至 Apple 服务器处理。应用在本地解析日程，不保存录音文件。</li>
       <li><strong>相机与相册权限（可选）：</strong>相机仅用于在本地扫描设备换机同步二维码或他人分享的日程二维码；相册仅在您主动点击「保存到相册」或「从相册选图识别」时在设备端通过 Apple <code>Vision</code> 框架离线识别二维码，所有图像均不离开您的设备。</li>
     </ul>
 
@@ -64,6 +65,7 @@
     <ul>
       <li><strong>Calendars (Optional, Read-Only):</strong> Used strictly on-device via <code>EventKit</code> to overlay existing calendar events on your timeline when enabled. Never modified or uploaded.</li>
       <li><strong>Alarms &amp; Live Activities (iOS):</strong> Used locally via <code>AlarmKit</code> and <code>ActivityKit</code> to deliver alerts and countdowns for blocks you mark.</li>
+      <li><strong>Microphone &amp; Speech Recognition (Optional)</strong> When you start dictation, the app uses the microphone and Apple’s speech recognition to transcribe your schedule. The system prefers on-device transcription and may send audio to Apple servers if local recognition is unavailable. The app parses the text locally and saves no audio files.</li>
       <li><strong>Camera &amp; Photos (Optional):</strong> Used strictly on-device to scan offline transfer/availability QR codes via Apple's <code>Vision</code> framework or to save exported schedule cards to your Photo Library.</li>
     </ul>
 
